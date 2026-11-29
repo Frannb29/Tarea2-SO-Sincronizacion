@@ -15,13 +15,36 @@ public:
 
 private:
     Politica politica;
+
+    // Candado del monitor: garantiza exclusión mutua en todos los métodos públicos
     std::mutex m;
+
+    // Registro de eventos (Pide, Entra, Sale) protegido por el mismo mutex 'm'
     std::vector<AnotacionTraza> traza;
     bool traza_activa = true;
     void anotar(Tipo t, Accion a, long turno = -1);
-    // MOCK
-    std::condition_variable cv;
-    int lect_act = 0;
-    bool esc_act = false;
-    int esc_esp = 0;    
+
+    // Colas de espera pasiva (sin consumo de CPU) separadas por tipo de hebra
+    std::condition_variable cv_lectores;
+    std::condition_variable cv_escritores;
+
+    // Variables de estado interno del monitor (solo modificables bajo mutex 'm')
+    int lect_act = 0;     // Lectoras leyendo actualmente dentro del recurso
+    int lect_esp = 0;     // Lectoras bloqueadas esperando entrar
+    bool esc_act = false; // True si hay una escritora modificando el recurso
+    int esc_esp = 0;      // Escritoras bloqueadas esperando entrar
+
+    // Política A: Prioridad de lectores
+    void entrar_lectura_lectores();
+    void salir_lectura_lectores();
+    void entrar_escritura_lectores();
+    void salir_escritura_lectores();
+
+    // Política B: Prioridad de escritores
+    void entrar_lectura_escritores();
+    void salir_lectura_escritores();
+    void entrar_escritura_escritores();
+    void salir_escritura_escritores();
+
+    // [Espacio reservado para Política C: FIFO - Integrante 3]
 };
