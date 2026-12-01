@@ -1,6 +1,7 @@
 #pragma once
 #include <condition_variable>
 #include <mutex>
+#include <unordered_map>
 #include "common.h"
 
 class MonitorRW : public ControlRW {
@@ -23,5 +24,8 @@ private:
     std::condition_variable cv;
     int lect_act = 0;
     bool esc_act = false;
-    int esc_esp = 0;    
+    int esc_esp = 0;
+    long siguiente_turno = 0;
+    long turno_actual = 0;
+    std::unordered_map<int, long> turnos_activos;
 };
