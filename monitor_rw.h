@@ -39,6 +39,7 @@ private:
     int esc_esp = 0;      // Escritoras bloqueadas esperando entrar
     long turno_fifo = 0;
     std::deque<SolicitudFifo> cola_fifo;
+    std::unordered_map<int, long> turnos_activos;
 
     // Política A: Prioridad de lectores
     void entrar_lectura_lectores();

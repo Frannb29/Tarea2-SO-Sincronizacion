@@ -23,7 +23,6 @@ void MonitorRW::salir_lectura() {
         case Politica::Escritores: salir_lectura_escritores(); break;
         case Politica::Fifo:       salir_lectura_fifo(); break;
     }
-    cv.notify_all();
 }
 void MonitorRW::entrar_escritura() {
     switch (politica) {
@@ -86,14 +85,7 @@ void MonitorRW::entrar_escritura_lectores() {
 void MonitorRW::salir_escritura_lectores() {
     std::unique_lock<std::mutex> lk(m);
     esc_act = false;
-    if (politica == Politica::Fifo) {
-        auto it = turnos_activos.find(id_hebra);
-        long turno = it->second;
-        turnos_activos.erase(it);
-        anotar(Tipo::Escritora, Accion::Sale, turno);
-    } else {
-        anotar(Tipo::Escritora, Accion::Sale);
-    }
+    anotar(Tipo::Escritora, Accion::Sale);
 }
 
 // POLÍTICA C: FIFO (R5)
@@ -111,6 +103,7 @@ void MonitorRW::entrar_lectura_fifo() {
 
     cola_fifo.pop_front();
     lect_act++;
+    turnos_activos.emplace(id_hebra, turno);
     anotar(Tipo::Lectora, Accion::Entra, turno);
     cv_fifo.notify_all();
 }
@@ -118,7 +111,10 @@ void MonitorRW::entrar_lectura_fifo() {
 void MonitorRW::salir_lectura_fifo() {
     std::unique_lock<std::mutex> lk(m);
     lect_act--;
-    anotar(Tipo::Lectora, Accion::Sale);
+    auto it = turnos_activos.find(id_hebra);
+    long turno = it->second;
+    turnos_activos.erase(it);
+    anotar(Tipo::Lectora, Accion::Sale, turno);
     cv_fifo.notify_all();
 }
 
@@ -136,6 +132,7 @@ void MonitorRW::entrar_escritura_fifo() {
 
     cola_fifo.pop_front();
     esc_act = true;
+    turnos_activos.emplace(id_hebra, turno);
     anotar(Tipo::Escritora, Accion::Entra, turno);
     cv_fifo.notify_all();
 }
@@ -143,6 +140,9 @@ void MonitorRW::entrar_escritura_fifo() {
 void MonitorRW::salir_escritura_fifo() {
     std::unique_lock<std::mutex> lk(m);
     esc_act = false;
-    anotar(Tipo::Escritora, Accion::Sale);
+    auto it = turnos_activos.find(id_hebra);
+    long turno = it->second;
+    turnos_activos.erase(it);
+    anotar(Tipo::Escritora, Accion::Sale, turno);
     cv_fifo.notify_all();
 }
