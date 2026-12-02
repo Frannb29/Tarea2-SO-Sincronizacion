@@ -22,7 +22,11 @@ private:
     };
 
     Politica politica;
+
+    // Candado del monitor: garantiza exclusión mutua en todos los métodos públicos
     std::mutex m;
+
+    // Registro de eventos (Pide, Entra, Sale) protegido por el mismo mutex 'm'
     std::vector<AnotacionTraza> traza;
     bool traza_activa = true;
     void anotar(Tipo t, Accion a, long turno = -1);

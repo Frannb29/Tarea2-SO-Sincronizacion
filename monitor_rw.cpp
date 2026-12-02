@@ -4,12 +4,24 @@
 
 MonitorRW::MonitorRW(Politica p) : politica(p) {}
 
+// Registra un evento en la traza. Debe llamarse SIEMPRE teniendo adquirido el mutex 'm'.
 void MonitorRW::anotar(Tipo t, Accion a, long turno) {
     if (traza_activa) traza.push_back({id_hebra, t, a, turno});
 }
-void MonitorRW::activar_traza(bool b) { std::lock_guard<std::mutex> g(m); traza_activa = b; }
-std::vector<AnotacionTraza> MonitorRW::obtener_traza() { std::lock_guard<std::mutex> g(m); return traza; }
 
+
+void MonitorRW::activar_traza(bool b) {
+    std::lock_guard<std::mutex> g(m);
+    traza_activa = b;
+}
+
+std::vector<AnotacionTraza> MonitorRW::obtener_traza() {
+    std::lock_guard<std::mutex> g(m);
+    return traza;
+}
+
+
+// - Despacho de métodos públicos según la política elegida -
 void MonitorRW::entrar_lectura() {
     switch (politica) {
         case Politica::Lectores:   entrar_lectura_lectores(); break;
@@ -17,6 +29,7 @@ void MonitorRW::entrar_lectura() {
         case Politica::Fifo:       entrar_lectura_fifo(); break;
     }
 }
+
 void MonitorRW::salir_lectura() {
     switch (politica) {
         case Politica::Lectores:   salir_lectura_lectores(); break;
@@ -86,6 +99,70 @@ void MonitorRW::salir_escritura_lectores() {
     std::unique_lock<std::mutex> lk(m);
     esc_act = false;
     anotar(Tipo::Escritora, Accion::Sale);
+
+    // Prioridad a lectoras: si hay lectoras esperando, entran TODAS juntas
+    if (lect_esp > 0) {
+        cv_lectores.notify_all();
+    } else if (esc_esp > 0) {
+        cv_escritores.notify_one();
+    }
+}
+
+// POLÍTICA B: PRIORIDAD DE ESCRITORES (R4)
+
+void MonitorRW::entrar_lectura_escritores() {
+    std::unique_lock<std::mutex> lk(m);
+    anotar(Tipo::Lectora, Accion::Pide);
+
+    lect_esp++;
+    // Se bloquea si hay una escritora activa O si hay escritoras esperando
+    while (esc_act || esc_esp > 0) {
+        cv_lectores.wait(lk);
+    }
+    lect_esp--;
+    lect_act++;
+
+    anotar(Tipo::Lectora, Accion::Entra);
+}
+
+void MonitorRW::salir_lectura_escritores() {
+    std::unique_lock<std::mutex> lk(m);
+    lect_act--;
+    anotar(Tipo::Lectora, Accion::Sale);
+
+    // Si fui la última lectora en salir y hay escritoras esperando, despierto a una
+    if (lect_act == 0 && esc_esp > 0) {
+        cv_escritores.notify_one();
+    }
+}
+
+void MonitorRW::entrar_escritura_escritores() {
+    std::unique_lock<std::mutex> lk(m);
+    anotar(Tipo::Escritora, Accion::Pide);
+
+    esc_esp++;
+    // Solo espera mientras el recurso esté ocupado (no cede paso a lectoras esperando)
+    while (esc_act || lect_act > 0) {
+        cv_escritores.wait(lk);
+    }
+    esc_esp--;
+    esc_act = true;
+
+    anotar(Tipo::Escritora, Accion::Entra);
+}
+
+
+void MonitorRW::salir_escritura_escritores() {
+    std::unique_lock<std::mutex> lk(m);
+    esc_act = false;
+    anotar(Tipo::Escritora, Accion::Sale);
+
+    // Prioridad a escritoras: primero atiende otra escritora; solo si no hay, libera lectoras
+    if (esc_esp > 0) {
+        cv_escritores.notify_one();
+    } else if (lect_esp > 0) {
+        cv_lectores.notify_all();
+    }
 }
 
 // POLÍTICA C: FIFO (R5)
