@@ -1,0 +1,1350 @@
+### cond lectores 1 1 20 500 500 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.024874 s / 0.001315 s
+  Espera lectoras (us)      : prom =    61.31 | max =   576.89
+  Espera escritoras (us)    : prom =   623.18 | max =  4709.16
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=19)
+============================================================
+CSV,cond,lectores,1,1,20,500,500,0.024874,0.001315,61.31,576.89,623.18,4709.16,1,0,SI,SI,19
+### cond lectores 1 1 20 500 500 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.024588 s / 0.001048 s
+  Espera lectoras (us)      : prom =     2.99 | max =    35.74
+  Espera escritoras (us)    : prom =   590.76 | max = 11799.15
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=19)
+============================================================
+CSV,cond,lectores,1,1,20,500,500,0.024588,0.001048,2.99,35.74,590.76,11799.15,1,0,SI,SI,19
+### cond lectores 1 1 20 500 500 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.026131 s / 0.001052 s
+  Espera lectoras (us)      : prom =    39.57 | max =   777.83
+  Espera escritoras (us)    : prom =   649.39 | max = 12945.86
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=20)
+============================================================
+CSV,cond,lectores,1,1,20,500,500,0.026131,0.001052,39.57,777.83,649.39,12945.86,1,0,SI,SI,20
+### cond lectores 1 1 20 500 500 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.024596 s / 0.000998 s
+  Espera lectoras (us)      : prom =     3.16 | max =    48.36
+  Espera escritoras (us)    : prom =   630.11 | max = 12582.10
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=19)
+============================================================
+CSV,cond,lectores,1,1,20,500,500,0.024596,0.000998,3.16,48.36,630.11,12582.10,1,0,SI,SI,19
+### cond lectores 1 1 20 500 500 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.024721 s / 0.001245 s
+  Espera lectoras (us)      : prom =    39.02 | max =   761.60
+  Espera escritoras (us)    : prom =   614.84 | max = 12249.57
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=20)
+============================================================
+CSV,cond,lectores,1,1,20,500,500,0.024721,0.001245,39.02,761.60,614.84,12249.57,1,0,SI,SI,20
+### cond escritores 1 1 20 500 500 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.024978 s / 0.001726 s
+  Espera lectoras (us)      : prom =   622.33 | max = 12418.56
+  Espera escritoras (us)    : prom =     5.00 | max =    77.03
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=0)
+============================================================
+CSV,cond,escritores,1,1,20,500,500,0.024978,0.001726,622.33,12418.56,5.00,77.03,1,0,SI,SI,0
+### cond escritores 1 1 20 500 500 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.025679 s / 0.002578 s
+  Espera lectoras (us)      : prom =   640.16 | max = 12666.80
+  Espera escritoras (us)    : prom =    45.34 | max =   834.65
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1)
+============================================================
+CSV,cond,escritores,1,1,20,500,500,0.025679,0.002578,640.16,12666.80,45.34,834.65,1,0,SI,SI,1
+### cond escritores 1 1 20 500 500 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.025274 s / 0.002984 s
+  Espera lectoras (us)      : prom =   633.64 | max = 12508.08
+  Espera escritoras (us)    : prom =    45.16 | max =   843.59
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1)
+============================================================
+CSV,cond,escritores,1,1,20,500,500,0.025274,0.002984,633.64,12508.08,45.16,843.59,1,0,SI,SI,1
+### cond escritores 1 1 20 500 500 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.025521 s / 0.002687 s
+  Espera lectoras (us)      : prom =   635.55 | max = 12555.46
+  Espera escritoras (us)    : prom =    41.04 | max =   780.99
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1)
+============================================================
+CSV,cond,escritores,1,1,20,500,500,0.025521,0.002687,635.55,12555.46,41.04,780.99,1,0,SI,SI,1
+### cond escritores 1 1 20 500 500 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 1 lectoras, 1 escritoras (K = 20)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 500 us
+  Total operaciones : 40 (20 lecturas, 20 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 20 (esperado: 20)
+  doble_version_final       : 40 (esperado: 40)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 1
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.025433 s / 0.002502 s
+  Espera lectoras (us)      : prom =   643.83 | max = 12755.15
+  Espera escritoras (us)    : prom =    40.97 | max =   777.54
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1)
+============================================================
+CSV,cond,escritores,1,1,20,500,500,0.025433,0.002502,643.83,12755.15,40.97,777.54,1,0,SI,SI,1
+### cond lectores 6 2 100 200 500 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.157264 s / 0.021630 s
+  Espera lectoras (us)      : prom =     3.11 | max =   304.68
+  Espera escritoras (us)    : prom =   632.47 | max = 94795.02
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=590)
+============================================================
+CSV,cond,lectores,6,2,100,200,500,0.157264,0.021630,3.11,304.68,632.47,94795.02,6,0,SI,SI,590
+### cond lectores 6 2 100 200 500 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.152845 s / 0.019320 s
+  Espera lectoras (us)      : prom =     2.58 | max =   316.23
+  Espera escritoras (us)    : prom =   594.19 | max = 90494.69
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=590)
+============================================================
+CSV,cond,lectores,6,2,100,200,500,0.152845,0.019320,2.58,316.23,594.19,90494.69,6,0,SI,SI,590
+### cond lectores 6 2 100 200 500 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.154759 s / 0.010804 s
+  Espera lectoras (us)      : prom =     1.49 | max =   119.03
+  Espera escritoras (us)    : prom =   600.93 | max = 91400.48
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=594)
+============================================================
+CSV,cond,lectores,6,2,100,200,500,0.154759,0.010804,1.49,119.03,600.93,91400.48,6,0,SI,SI,594
+### cond lectores 6 2 100 200 500 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.158435 s / 0.025272 s
+  Espera lectoras (us)      : prom =     3.92 | max =   363.04
+  Espera escritoras (us)    : prom =   622.53 | max = 93665.67
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=591)
+============================================================
+CSV,cond,lectores,6,2,100,200,500,0.158435,0.025272,3.92,363.04,622.53,93665.67,6,0,SI,SI,591
+### cond lectores 6 2 100 200 500 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.151827 s / 0.021266 s
+  Espera lectoras (us)      : prom =     2.76 | max =   429.88
+  Espera escritoras (us)    : prom =   779.79 | max = 66266.98
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=592)
+============================================================
+CSV,cond,lectores,6,2,100,200,500,0.151827,0.021266,2.76,429.88,779.79,66266.98,6,0,SI,SI,592
+### cond escritores 6 2 100 200 500 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.165515 s / 0.042634 s
+  Espera lectoras (us)      : prom =  1364.84 | max = 69096.26
+  Espera escritoras (us)    : prom =   360.99 | max = 62837.31
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=54)
+============================================================
+CSV,cond,escritores,6,2,100,200,500,0.165515,0.042634,1364.84,69096.26,360.99,62837.31,6,0,SI,SI,54
+### cond escritores 6 2 100 200 500 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.165755 s / 0.044873 s
+  Espera lectoras (us)      : prom =  1349.14 | max = 82501.50
+  Espera escritoras (us)    : prom =   356.80 | max = 62829.96
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=37)
+============================================================
+CSV,cond,escritores,6,2,100,200,500,0.165755,0.044873,1349.14,82501.50,356.80,62829.96,6,0,SI,SI,37
+### cond escritores 6 2 100 200 500 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.163449 s / 0.031642 s
+  Espera lectoras (us)      : prom =  1332.99 | max = 109686.96
+  Espera escritoras (us)    : prom =   573.53 | max = 62897.98
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=29)
+============================================================
+CSV,cond,escritores,6,2,100,200,500,0.163449,0.031642,1332.99,109686.96,573.53,62897.98,6,0,SI,SI,29
+### cond escritores 6 2 100 200 500 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.163468 s / 0.041895 s
+  Espera lectoras (us)      : prom =  1342.76 | max = 73443.65
+  Espera escritoras (us)    : prom =   353.27 | max = 63217.90
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=33)
+============================================================
+CSV,cond,escritores,6,2,100,200,500,0.163468,0.041895,1342.76,73443.65,353.27,63217.90,6,0,SI,SI,33
+### cond escritores 6 2 100 200 500 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 6 lectoras, 2 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 200 us | Escritura = 500 us
+  Total operaciones : 800 (600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 6
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.168137 s / 0.044052 s
+  Espera lectoras (us)      : prom =  1369.42 | max = 71135.87
+  Espera escritoras (us)    : prom =   370.06 | max = 62506.06
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=62)
+============================================================
+CSV,cond,escritores,6,2,100,200,500,0.168137,0.044052,1369.42,71135.87,370.06,62506.06,6,0,SI,SI,62
+### cond lectores 2 6 100 500 200 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.248117 s / 0.035752 s
+  Espera lectoras (us)      : prom =     9.41 | max =   385.49
+  Espera escritoras (us)    : prom =  1402.82 | max = 217147.19
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=198)
+============================================================
+CSV,cond,lectores,2,6,100,500,200,0.248117,0.035752,9.41,385.49,1402.82,217147.19,2,0,SI,SI,198
+### cond lectores 2 6 100 500 200 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.248898 s / 0.026136 s
+  Espera lectoras (us)      : prom =    29.34 | max =  1952.58
+  Espera escritoras (us)    : prom =  1448.91 | max = 169660.36
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=198)
+============================================================
+CSV,cond,lectores,2,6,100,500,200,0.248898,0.026136,29.34,1952.58,1448.91,169660.36,2,0,SI,SI,198
+### cond lectores 2 6 100 500 200 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.243209 s / 0.037348 s
+  Espera lectoras (us)      : prom =    10.57 | max =   515.54
+  Espera escritoras (us)    : prom =  1423.77 | max = 195545.71
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=199)
+============================================================
+CSV,cond,lectores,2,6,100,500,200,0.243209,0.037348,10.57,515.54,1423.77,195545.71,2,0,SI,SI,199
+### cond lectores 2 6 100 500 200 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.245841 s / 0.033644 s
+  Espera lectoras (us)      : prom =     5.22 | max =   171.85
+  Espera escritoras (us)    : prom =  1469.93 | max = 208997.45
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=198)
+============================================================
+CSV,cond,lectores,2,6,100,500,200,0.245841,0.033644,5.22,171.85,1469.93,208997.45,2,0,SI,SI,198
+### cond lectores 2 6 100 500 200 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.241651 s / 0.032418 s
+  Espera lectoras (us)      : prom =     3.58 | max =   243.81
+  Espera escritoras (us)    : prom =  1369.14 | max = 212521.90
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=199)
+============================================================
+CSV,cond,lectores,2,6,100,500,200,0.241651,0.032418,3.58,243.81,1369.14,212521.90,2,0,SI,SI,199
+### cond escritores 2 6 100 500 200 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.245952 s / 0.042314 s
+  Espera lectoras (us)      : prom =  1822.93 | max = 182107.61
+  Espera escritoras (us)    : prom =   761.87 | max = 151157.92
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=3)
+============================================================
+CSV,cond,escritores,2,6,100,500,200,0.245952,0.042314,1822.93,182107.61,761.87,151157.92,2,0,SI,SI,3
+### cond escritores 2 6 100 500 200 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.248946 s / 0.041859 s
+  Espera lectoras (us)      : prom =  1860.13 | max = 186110.85
+  Espera escritoras (us)    : prom =   838.92 | max = 155388.77
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=2)
+============================================================
+CSV,cond,escritores,2,6,100,500,200,0.248946,0.041859,1860.13,186110.85,838.92,155388.77,2,0,SI,SI,2
+### cond escritores 2 6 100 500 200 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.247550 s / 0.040185 s
+  Espera lectoras (us)      : prom =  1848.75 | max = 167872.78
+  Espera escritoras (us)    : prom =   767.92 | max = 152235.09
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=6)
+============================================================
+CSV,cond,escritores,2,6,100,500,200,0.247550,0.040185,1848.75,167872.78,767.92,152235.09,2,0,SI,SI,6
+### cond escritores 2 6 100 500 200 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.247211 s / 0.040248 s
+  Espera lectoras (us)      : prom =  1842.39 | max = 184338.87
+  Espera escritoras (us)    : prom =   772.71 | max = 153483.44
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=2)
+============================================================
+CSV,cond,escritores,2,6,100,500,200,0.247211,0.040248,1842.39,184338.87,772.71,153483.44,2,0,SI,SI,2
+### cond escritores 2 6 100 500 200 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 2 lectoras, 6 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 500 us | Escritura = 200 us
+  Total operaciones : 800 (200 lecturas, 600 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 600 (esperado: 600)
+  doble_version_final       : 1200 (esperado: 1200)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.247927 s / 0.041689 s
+  Espera lectoras (us)      : prom =  1850.27 | max = 155498.11
+  Espera escritoras (us)    : prom =   773.09 | max = 153158.58
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=6)
+============================================================
+CSV,cond,escritores,2,6,100,500,200,0.247927,0.041689,1850.27,155498.11,773.09,153158.58,2,0,SI,SI,6
+### cond lectores 8 8 100 0 0 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.012395 s / 0.024820 s
+  Espera lectoras (us)      : prom =     8.92 | max =  1306.91
+  Espera escritoras (us)    : prom =    78.06 | max =  2387.41
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=190)
+============================================================
+CSV,cond,lectores,8,8,100,0,0,0.012395,0.024820,8.92,1306.91,78.06,2387.41,2,0,SI,SI,190
+### cond lectores 8 8 100 0 0 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.006768 s / 0.018434 s
+  Espera lectoras (us)      : prom =     3.12 | max =   365.25
+  Espera escritoras (us)    : prom =    50.57 | max =   958.29
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=404)
+============================================================
+CSV,cond,lectores,8,8,100,0,0,0.006768,0.018434,3.12,365.25,50.57,958.29,2,0,SI,SI,404
+### cond lectores 8 8 100 0 0 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.005835 s / 0.015902 s
+  Espera lectoras (us)      : prom =     5.36 | max =   566.66
+  Espera escritoras (us)    : prom =    44.96 | max =  1039.47
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=681)
+============================================================
+CSV,cond,lectores,8,8,100,0,0,0.005835,0.015902,5.36,566.66,44.96,1039.47,2,0,SI,SI,681
+### cond lectores 8 8 100 0 0 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 3
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.005226 s / 0.013809 s
+  Espera lectoras (us)      : prom =     4.26 | max =   244.71
+  Espera escritoras (us)    : prom =    34.68 | max =   915.78
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=306)
+============================================================
+CSV,cond,lectores,8,8,100,0,0,0.005226,0.013809,4.26,244.71,34.68,915.78,3,0,SI,SI,306
+### cond lectores 8 8 100 0 0 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.005994 s / 0.015566 s
+  Espera lectoras (us)      : prom =     3.48 | max =   303.62
+  Espera escritoras (us)    : prom =    43.45 | max =  1077.08
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=515)
+============================================================
+CSV,cond,lectores,8,8,100,0,0,0.005994,0.015566,3.48,303.62,43.45,1077.08,2,0,SI,SI,515
+### cond escritores 8 8 100 0 0 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.005353 s / 0.014500 s
+  Espera lectoras (us)      : prom =    39.62 | max =  4243.65
+  Espera escritoras (us)    : prom =    32.17 | max =   563.40
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=36)
+============================================================
+CSV,cond,escritores,8,8,100,0,0,0.005353,0.014500,39.62,4243.65,32.17,563.40,2,0,SI,SI,36
+### cond escritores 8 8 100 0 0 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.005467 s / 0.012297 s
+  Espera lectoras (us)      : prom =    36.93 | max =  4913.25
+  Espera escritoras (us)    : prom =    28.28 | max =   567.31
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=7)
+============================================================
+CSV,cond,escritores,8,8,100,0,0,0.005467,0.012297,36.93,4913.25,28.28,567.31,2,0,SI,SI,7
+### cond escritores 8 8 100 0 0 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.004996 s / 0.013245 s
+  Espera lectoras (us)      : prom =    37.65 | max =  3844.34
+  Espera escritoras (us)    : prom =    28.81 | max =   640.09
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=14)
+============================================================
+CSV,cond,escritores,8,8,100,0,0,0.004996,0.013245,37.65,3844.34,28.81,640.09,2,0,SI,SI,14
+### cond escritores 8 8 100 0 0 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.004307 s / 0.010079 s
+  Espera lectoras (us)      : prom =    34.46 | max =  3065.28
+  Espera escritoras (us)    : prom =    18.01 | max =   887.50
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=45)
+============================================================
+CSV,cond,escritores,8,8,100,0,0,0.004307,0.010079,34.46,3065.28,18.01,887.50,2,0,SI,SI,45
+### cond escritores 8 8 100 0 0 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 8 escritoras (K = 100)
+  Duracion trabajo  : Lectura = 0 us | Escritura = 0 us
+  Total operaciones : 1600 (800 lecturas, 800 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 800 (esperado: 800)
+  doble_version_final       : 1600 (esperado: 1600)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 2
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.005851 s / 0.015404 s
+  Espera lectoras (us)      : prom =    49.69 | max =  4594.53
+  Espera escritoras (us)    : prom =    34.62 | max =   610.39
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=15)
+============================================================
+CSV,cond,escritores,8,8,100,0,0,0.005851,0.015404,49.69,4594.53,34.62,610.39,2,0,SI,SI,15
+### cond lectores 8 1 200 1000 100 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.260524 s / 0.032587 s
+  Espera lectoras (us)      : prom =     2.19 | max =   300.11
+  Espera escritoras (us)    : prom =  1133.06 | max = 226501.94
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1593)
+============================================================
+CSV,cond,lectores,8,1,200,1000,100,0.260524,0.032587,2.19,300.11,1133.06,226501.94,8,0,SI,SI,1593
+### cond lectores 8 1 200 1000 100 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.265226 s / 0.025948 s
+  Espera lectoras (us)      : prom =     1.67 | max =   234.25
+  Espera escritoras (us)    : prom =  1149.17 | max = 229722.59
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1592)
+============================================================
+CSV,cond,lectores,8,1,200,1000,100,0.265226,0.025948,1.67,234.25,1149.17,229722.59,8,0,SI,SI,1592
+### cond lectores 8 1 200 1000 100 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.261882 s / 0.042219 s
+  Espera lectoras (us)      : prom =     3.12 | max =   533.29
+  Espera escritoras (us)    : prom =  1129.25 | max = 225717.14
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1592)
+============================================================
+CSV,cond,lectores,8,1,200,1000,100,0.261882,0.042219,3.12,533.29,1129.25,225717.14,8,0,SI,SI,1592
+### cond lectores 8 1 200 1000 100 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.257937 s / 0.031029 s
+  Espera lectoras (us)      : prom =     1.86 | max =   265.63
+  Espera escritoras (us)    : prom =  1114.91 | max = 222876.00
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1592)
+============================================================
+CSV,cond,lectores,8,1,200,1000,100,0.257937,0.031029,1.86,265.63,1114.91,222876.00,8,0,SI,SI,1592
+### cond lectores 8 1 200 1000 100 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / lectores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.263743 s / 0.041822 s
+  Espera lectoras (us)      : prom =     3.28 | max =   895.45
+  Espera escritoras (us)    : prom =  1138.30 | max = 227490.52
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=1593)
+============================================================
+CSV,cond,lectores,8,1,200,1000,100,0.263743,0.041822,3.28,895.45,1138.30,227490.52,8,0,SI,SI,1593
+### cond escritores 8 1 200 1000 100 (rep 1)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.327676 s / 0.084108 s
+  Espera lectoras (us)      : prom =   485.82 | max = 31535.61
+  Espera escritoras (us)    : prom =   357.55 | max =  1614.90
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=111)
+============================================================
+CSV,cond,escritores,8,1,200,1000,100,0.327676,0.084108,485.82,31535.61,357.55,1614.90,8,0,SI,SI,111
+### cond escritores 8 1 200 1000 100 (rep 2)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.359382 s / 0.087180 s
+  Espera lectoras (us)      : prom =   630.85 | max = 55820.96
+  Espera escritoras (us)    : prom =   486.03 | max =  2754.55
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=142)
+============================================================
+CSV,cond,escritores,8,1,200,1000,100,0.359382,0.087180,630.85,55820.96,486.03,2754.55,8,0,SI,SI,142
+### cond escritores 8 1 200 1000 100 (rep 3)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.342260 s / 0.100950 s
+  Espera lectoras (us)      : prom =   558.48 | max = 51953.07
+  Espera escritoras (us)    : prom =   421.98 | max =  1839.28
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=125)
+============================================================
+CSV,cond,escritores,8,1,200,1000,100,0.342260,0.100950,558.48,51953.07,421.98,1839.28,8,0,SI,SI,125
+### cond escritores 8 1 200 1000 100 (rep 4)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.350533 s / 0.101201 s
+  Espera lectoras (us)      : prom =   595.06 | max = 34953.96
+  Espera escritoras (us)    : prom =   473.89 | max =  2068.55
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=150)
+============================================================
+CSV,cond,escritores,8,1,200,1000,100,0.350533,0.101201,595.06,34953.96,473.89,2068.55,8,0,SI,SI,150
+### cond escritores 8 1 200 1000 100 (rep 5)
+
+============================================================
+  RESUMEN DE EJECUCION: LECTORES Y ESCRITORES
+============================================================
+  Modo / Politica   : cond / escritores (Traza: SI)
+  Hebras (L / E)    : 8 lectoras, 1 escritoras (K = 200)
+  Duracion trabajo  : Lectura = 1000 us | Escritura = 100 us
+  Total operaciones : 1800 (1600 lecturas, 200 escrituras)
+------------------------------------------------------------
+  INTEGRIDAD Y EXCLUSION MUTUA
+------------------------------------------------------------
+  version_final             : 200 (esperado: 200)
+  doble_version_final       : 400 (esperado: 400)
+  inconsistencias           : 0
+  violaciones_exclusion     : 0
+  lectores_simultaneos_max  : 8
+------------------------------------------------------------
+  RENDIMIENTO Y TIEMPOS DE ESPERA
+------------------------------------------------------------
+  Tiempo pared / CPU        : 0.360056 s / 0.086055 s
+  Espera lectoras (us)      : prom =   624.11 | max = 37885.53
+  Espera escritoras (us)    : prom =   528.41 | max =  5118.22
+============================================================
+  RESULTADO FINAL: correcto=SI | politica_ok=SI (evidencia=166)
+============================================================
+CSV,cond,escritores,8,1,200,1000,100,0.360056,0.086055,624.11,37885.53,528.41,5118.22,8,0,SI,SI,166
