@@ -10,14 +10,14 @@ void MonitorRW::anotar(Tipo t, Accion a, long turno) {
 }
 
 
-void MonitorRW::activar_traza(bool b) { 
-    std::lock_guard<std::mutex> g(m); 
-    traza_activa = b; 
+void MonitorRW::activar_traza(bool b) {
+    std::lock_guard<std::mutex> g(m);
+    traza_activa = b;
 }
 
-std::vector<AnotacionTraza> MonitorRW::obtener_traza() { 
-    std::lock_guard<std::mutex> g(m); 
-    return traza; 
+std::vector<AnotacionTraza> MonitorRW::obtener_traza() {
+    std::lock_guard<std::mutex> g(m);
+    return traza;
 }
 
 
@@ -26,7 +26,7 @@ void MonitorRW::entrar_lectura() {
     switch (politica) {
         case Politica::Lectores:   entrar_lectura_lectores(); break;
         case Politica::Escritores: entrar_lectura_escritores(); break;
-        case Politica::Fifo:       /* Implementar Integrante 3 */ break;
+        case Politica::Fifo:       entrar_lectura_fifo(); break;
     }
 }
 
@@ -34,23 +34,21 @@ void MonitorRW::salir_lectura() {
     switch (politica) {
         case Politica::Lectores:   salir_lectura_lectores(); break;
         case Politica::Escritores: salir_lectura_escritores(); break;
-        case Politica::Fifo:       /* Implementar Integrante 3 */ break;
+        case Politica::Fifo:       salir_lectura_fifo(); break;
     }
 }
-
 void MonitorRW::entrar_escritura() {
     switch (politica) {
         case Politica::Lectores:   entrar_escritura_lectores(); break;
         case Politica::Escritores: entrar_escritura_escritores(); break;
-        case Politica::Fifo:       /* Implementar Integrante 3 */ break;
+        case Politica::Fifo:       entrar_escritura_fifo(); break;
     }
 }
-
 void MonitorRW::salir_escritura() {
     switch (politica) {
         case Politica::Lectores:   salir_escritura_lectores(); break;
         case Politica::Escritores: salir_escritura_escritores(); break;
-        case Politica::Fifo:       /* Implementar Integrante 3 */ break;
+        case Politica::Fifo:       salir_escritura_fifo(); break;
     }
 }
 
@@ -153,6 +151,7 @@ void MonitorRW::entrar_escritura_escritores() {
     anotar(Tipo::Escritora, Accion::Entra);
 }
 
+
 void MonitorRW::salir_escritura_escritores() {
     std::unique_lock<std::mutex> lk(m);
     esc_act = false;
@@ -164,4 +163,63 @@ void MonitorRW::salir_escritura_escritores() {
     } else if (lect_esp > 0) {
         cv_lectores.notify_all();
     }
+}
+
+// POLÍTICA C: FIFO (R5)
+
+void MonitorRW::entrar_lectura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    long turno = turno_fifo++;
+    anotar(Tipo::Lectora, Accion::Pide, turno);
+    cola_fifo.push_back({Tipo::Lectora, turno});
+
+    while (esc_act || cola_fifo.front().tipo != Tipo::Lectora ||
+           cola_fifo.front().turno != turno) {
+        cv_fifo.wait(lk);
+    }
+
+    cola_fifo.pop_front();
+    lect_act++;
+    turnos_activos.emplace(id_hebra, turno);
+    anotar(Tipo::Lectora, Accion::Entra, turno);
+    cv_fifo.notify_all();
+}
+
+void MonitorRW::salir_lectura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    lect_act--;
+    auto it = turnos_activos.find(id_hebra);
+    long turno = it->second;
+    turnos_activos.erase(it);
+    anotar(Tipo::Lectora, Accion::Sale, turno);
+    cv_fifo.notify_all();
+}
+
+void MonitorRW::entrar_escritura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    long turno = turno_fifo++;
+    anotar(Tipo::Escritora, Accion::Pide, turno);
+    cola_fifo.push_back({Tipo::Escritora, turno});
+
+    while (esc_act || lect_act > 0 ||
+           cola_fifo.front().tipo != Tipo::Escritora ||
+           cola_fifo.front().turno != turno) {
+        cv_fifo.wait(lk);
+    }
+
+    cola_fifo.pop_front();
+    esc_act = true;
+    turnos_activos.emplace(id_hebra, turno);
+    anotar(Tipo::Escritora, Accion::Entra, turno);
+    cv_fifo.notify_all();
+}
+
+void MonitorRW::salir_escritura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    esc_act = false;
+    auto it = turnos_activos.find(id_hebra);
+    long turno = it->second;
+    turnos_activos.erase(it);
+    anotar(Tipo::Escritora, Accion::Sale, turno);
+    cv_fifo.notify_all();
 }
