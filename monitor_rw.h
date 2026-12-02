@@ -1,5 +1,6 @@
 #pragma once
 #include <condition_variable>
+#include <deque>
 #include <mutex>
 #include <unordered_map>
 #include "common.h"
@@ -15,17 +16,45 @@ public:
     void activar_traza(bool b);
 
 private:
+    struct SolicitudFifo {
+        Tipo tipo;
+        long turno;
+    };
+
     Politica politica;
     std::mutex m;
     std::vector<AnotacionTraza> traza;
     bool traza_activa = true;
     void anotar(Tipo t, Accion a, long turno = -1);
-    // MOCK
-    std::condition_variable cv;
-    int lect_act = 0;
-    bool esc_act = false;
-    int esc_esp = 0;
-    long siguiente_turno = 0;
-    long turno_actual = 0;
-    std::unordered_map<int, long> turnos_activos;
+
+    // Colas de espera pasiva (sin consumo de CPU) separadas por tipo de hebra
+    std::condition_variable cv_lectores;
+    std::condition_variable cv_escritores;
+    std::condition_variable cv_fifo;
+
+    // Variables de estado interno del monitor (solo modificables bajo mutex 'm')
+    int lect_act = 0;     // Lectoras leyendo actualmente dentro del recurso
+    int lect_esp = 0;     // Lectoras bloqueadas esperando entrar
+    bool esc_act = false; // True si hay una escritora modificando el recurso
+    int esc_esp = 0;      // Escritoras bloqueadas esperando entrar
+    long turno_fifo = 0;
+    std::deque<SolicitudFifo> cola_fifo;
+
+    // Política A: Prioridad de lectores
+    void entrar_lectura_lectores();
+    void salir_lectura_lectores();
+    void entrar_escritura_lectores();
+    void salir_escritura_lectores();
+
+    // Política B: Prioridad de escritores
+    void entrar_lectura_escritores();
+    void salir_lectura_escritores();
+    void entrar_escritura_escritores();
+    void salir_escritura_escritores();
+
+    // Política C: FIFO
+    void entrar_lectura_fifo();
+    void salir_lectura_fifo();
+    void entrar_escritura_fifo();
+    void salir_escritura_fifo();
 };

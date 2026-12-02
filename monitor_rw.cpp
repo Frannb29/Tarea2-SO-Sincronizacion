@@ -11,59 +11,79 @@ void MonitorRW::activar_traza(bool b) { std::lock_guard<std::mutex> g(m); traza_
 std::vector<AnotacionTraza> MonitorRW::obtener_traza() { std::lock_guard<std::mutex> g(m); return traza; }
 
 void MonitorRW::entrar_lectura() {
-    std::unique_lock<std::mutex> lk(m);
-    long turno = -1;
-    if (politica == Politica::Fifo) {
-        turno = siguiente_turno++;
-        anotar(Tipo::Lectora, Accion::Pide, turno);
-        cv.wait(lk, [&] { return turno == turno_actual && !esc_act; });
-    } else {
-        anotar(Tipo::Lectora, Accion::Pide);
-        while (esc_act || esc_esp > 0) cv.wait(lk);
-    }
-    lect_act++;
-    if (politica == Politica::Fifo) {
-        turnos_activos.emplace(id_hebra, turno);
-        ++turno_actual;
-        anotar(Tipo::Lectora, Accion::Entra, turno);
-        cv.notify_all();
-    } else {
-        anotar(Tipo::Lectora, Accion::Entra);
+    switch (politica) {
+        case Politica::Lectores:   entrar_lectura_lectores(); break;
+        case Politica::Escritores: entrar_lectura_escritores(); break;
+        case Politica::Fifo:       entrar_lectura_fifo(); break;
     }
 }
 void MonitorRW::salir_lectura() {
-    std::unique_lock<std::mutex> lk(m);
-    lect_act--;
-    if (politica == Politica::Fifo) {
-        auto it = turnos_activos.find(id_hebra);
-        long turno = it->second;
-        turnos_activos.erase(it);
-        anotar(Tipo::Lectora, Accion::Sale, turno);
-    } else {
-        anotar(Tipo::Lectora, Accion::Sale);
+    switch (politica) {
+        case Politica::Lectores:   salir_lectura_lectores(); break;
+        case Politica::Escritores: salir_lectura_escritores(); break;
+        case Politica::Fifo:       salir_lectura_fifo(); break;
     }
     cv.notify_all();
 }
 void MonitorRW::entrar_escritura() {
-    std::unique_lock<std::mutex> lk(m);
-    long turno = -1;
-    if (politica == Politica::Fifo) {
-        turno = siguiente_turno++;
-        anotar(Tipo::Escritora, Accion::Pide, turno);
-        cv.wait(lk, [&] { return turno == turno_actual && !esc_act && lect_act == 0; });
-        ++turno_actual;
-        esc_act = true;
-        turnos_activos.emplace(id_hebra, turno);
-        anotar(Tipo::Escritora, Accion::Entra, turno);
-    } else {
-        anotar(Tipo::Escritora, Accion::Pide);
-        esc_esp++;
-        while (esc_act || lect_act > 0) cv.wait(lk);
-        esc_esp--; esc_act = true;
-        anotar(Tipo::Escritora, Accion::Entra);
+    switch (politica) {
+        case Politica::Lectores:   entrar_escritura_lectores(); break;
+        case Politica::Escritores: entrar_escritura_escritores(); break;
+        case Politica::Fifo:       entrar_escritura_fifo(); break;
     }
 }
 void MonitorRW::salir_escritura() {
+    switch (politica) {
+        case Politica::Lectores:   salir_escritura_lectores(); break;
+        case Politica::Escritores: salir_escritura_escritores(); break;
+        case Politica::Fifo:       salir_escritura_fifo(); break;
+    }
+}
+
+// POLÍTICA A: PRIORIDAD DE LECTORES (R3)
+
+void MonitorRW::entrar_lectura_lectores() {
+    std::unique_lock<std::mutex> lk(m); // Adquiere exclusión mutua del monitor
+    anotar(Tipo::Lectora, Accion::Pide);
+
+    lect_esp++;
+    // Solo espera si hay una escritora activa (ignora escritoras esperando)
+    while (esc_act) {
+        cv_lectores.wait(lk); // Libera 'm' y duerme hasta recibir notificación
+    }
+    lect_esp--;
+    lect_act++;
+
+    anotar(Tipo::Lectora, Accion::Entra);
+} // 'lk' libera 'm' automáticamente al salir de la función (RAII)
+
+void MonitorRW::salir_lectura_lectores() {
+    std::unique_lock<std::mutex> lk(m);
+    lect_act--;
+    anotar(Tipo::Lectora, Accion::Sale);
+
+    // Solo despierta a una escritora si ya no quedan lectoras leyendo NI esperando
+    if (lect_act == 0 && lect_esp == 0 && esc_esp > 0) {
+        cv_escritores.notify_one();
+    }
+}
+
+void MonitorRW::entrar_escritura_lectores() {
+    std::unique_lock<std::mutex> lk(m);
+    anotar(Tipo::Escritora, Accion::Pide);
+
+    esc_esp++;
+    // Espera si hay alguien dentro O si hay lectoras pendientes por entrar
+    while (esc_act || lect_act > 0 || lect_esp > 0) {
+        cv_escritores.wait(lk);
+    }
+    esc_esp--;
+    esc_act = true;
+
+    anotar(Tipo::Escritora, Accion::Entra);
+}
+
+void MonitorRW::salir_escritura_lectores() {
     std::unique_lock<std::mutex> lk(m);
     esc_act = false;
     if (politica == Politica::Fifo) {
@@ -74,5 +94,55 @@ void MonitorRW::salir_escritura() {
     } else {
         anotar(Tipo::Escritora, Accion::Sale);
     }
-    cv.notify_all();
+}
+
+// POLÍTICA C: FIFO (R5)
+
+void MonitorRW::entrar_lectura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    long turno = turno_fifo++;
+    anotar(Tipo::Lectora, Accion::Pide, turno);
+    cola_fifo.push_back({Tipo::Lectora, turno});
+
+    while (esc_act || cola_fifo.front().tipo != Tipo::Lectora ||
+           cola_fifo.front().turno != turno) {
+        cv_fifo.wait(lk);
+    }
+
+    cola_fifo.pop_front();
+    lect_act++;
+    anotar(Tipo::Lectora, Accion::Entra, turno);
+    cv_fifo.notify_all();
+}
+
+void MonitorRW::salir_lectura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    lect_act--;
+    anotar(Tipo::Lectora, Accion::Sale);
+    cv_fifo.notify_all();
+}
+
+void MonitorRW::entrar_escritura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    long turno = turno_fifo++;
+    anotar(Tipo::Escritora, Accion::Pide, turno);
+    cola_fifo.push_back({Tipo::Escritora, turno});
+
+    while (esc_act || lect_act > 0 ||
+           cola_fifo.front().tipo != Tipo::Escritora ||
+           cola_fifo.front().turno != turno) {
+        cv_fifo.wait(lk);
+    }
+
+    cola_fifo.pop_front();
+    esc_act = true;
+    anotar(Tipo::Escritora, Accion::Entra, turno);
+    cv_fifo.notify_all();
+}
+
+void MonitorRW::salir_escritura_fifo() {
+    std::unique_lock<std::mutex> lk(m);
+    esc_act = false;
+    anotar(Tipo::Escritora, Accion::Sale);
+    cv_fifo.notify_all();
 }
